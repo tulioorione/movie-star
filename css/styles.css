@@ -81,6 +81,15 @@
   border-color: #BADBCC;
 }
 
+/* Home */
+#main-container {
+  background-color: #000;
+  color: #fff;
+  min-height: 65vh;
+  padding: 40px;
+}
+
+
 /* Footer */
 #footer {
   background-color: #000;
